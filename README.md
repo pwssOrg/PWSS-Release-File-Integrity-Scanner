@@ -32,11 +32,9 @@ The correct SSL passwords and an open-source license key are now included in the
 ```bash
 # Install on Linux
 ./linux_amd_install
-Install guide is located in the docs folder
 
 # Install on Windows 11
 Double click on install_integrity_hash_pwss
-
 
 # Install on Mac OS 
 Please contact our team at security@pwss.dev
@@ -44,6 +42,8 @@ Installation not supported on macOS < 10.15 (Catalina)
 ```
 
 [Install Guide WIN 11](https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/master/.github/assets/docs/Instructions_for_installing_Integrity_Hash_on_Windows_11.pdf)
+---
+[Install Guide Linux Linux_x64_amd](https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/tree/v1.8/linux_x64_amd_installer)
 
 
 
