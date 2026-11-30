@@ -1,2 +1,3 @@
-integrity_hash_enviroment : 8FCAA328E663BA324D728AC4ED61BE231BC7675E03D99CFE5D52A8162E4C8620 
+integrity_hash_enviroment (Windows line-endings) : 84084A141CA7F852DA63C6BB95A680F7FAA58E4171A89012D0B4F8ED2B089C7A  
 
+Please note that line endings may change the hash!

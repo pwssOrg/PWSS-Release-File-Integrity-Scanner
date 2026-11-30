@@ -6,8 +6,8 @@ Script_Version:1.8
 Script_Information
 
 : '
-This script will install Integrity Hash on your computer. It will download Java (jdk) (if needed) and Postgres SQL.
-Please note , if you have an existing Postgres installation - Talk to PWSS Representants before running it. In that case ,
+This script will install Integrity Hash on your computer. It will download Java (jdk) (if needed) and Postgres SQL. 
+Please note , if you have an existing Postgres installation - Talk to PWSS Representants before running it. In that case , 
 it may be a better option to insert the tables manually into your database
 '
 set -euo pipefail
@@ -331,6 +331,19 @@ else
   echo "Error: File '$FILE_PATH_2' does not exist."
 fi
 
+FILE_PATH_3="../file_integrity_scanner_app/linux/start_headless_cli"
+
+# Check if start_headless_cli exists
+if [[ -f "$FILE_PATH_3" ]]; then
+  # Check if start_headless_cli is executable
+  if [[ ! -x "$FILE_PATH_3" ]]; then
+
+   sudo chmod +x "$FILE_PATH_3"
+  fi
+else
+  echo "Error: File '$FILE_PATH_3' does not exist."
+fi
+
 
 echo "[INFO] Setting environment variables and aliases..."
 bash setup_enviroment/integrity_hash_enviroment $(realpath ../file_integrity_scanner_app/) $DB_USER $DB_PASSWORD $TRUSTSTORE_FIS_GUI $ssl_file_integrity_scanner
@@ -350,7 +363,8 @@ echo ""
 echo "------------------------------------------------------"
 echo "ALIASES INCLUDED:"
 echo "------------------------------------------------------"
-echo "integrity_hash          - Starts Integrity Hash"
+echo "integrity_hash          - Starts Integrity Hash GUI"
+echo "ie_cli                  - Starts Integrity Hash CLI"
 echo "integrity_hash_version  - Displays Integrity Hash version"
 echo "integrity_hash_path     - Navigates to the application folder"
 echo ""

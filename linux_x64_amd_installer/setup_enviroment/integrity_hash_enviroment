@@ -21,7 +21,8 @@ integrity_hash_install_path=$1
 integrity_hash_linux_path=${integrity_hash_install_path}"/linux/"
 
 #Aliases
-start_integrity_hash="alias integrity_hash='cd $integrity_hash_linux_path && bash start_integrity_hash'"
+start_gui="alias integrity_hash='cd $integrity_hash_linux_path && bash start_integrity_hash'"
+start_cli="alias ie_cli='bash -c $integrity_hash_linux_path/start_headless_cli'"
 integrity_hash_version_alias="alias integrity_hash_version='echo $Version'"
 jump_to_folder_for_integrity_hash_release_alias="alias integrity_hash_path='cd $integrity_hash_install_path && ls -lt'"
 
@@ -40,23 +41,25 @@ echo $lenght
 case $length in
         0)
                 ## Substitue old Integrity Hash aliases and enviroment variables
-                awk '!/alias integrity_hash/' ~/.bashrc > tmpfile && mv tmpfile ~/.bashrc
+                awk '!/alias ie_gui/' ~/.bashrc > tmpfile && mv tmpfile ~/.bashrc
+		awk '!/alias ie_cli/' ~/.bashrc > tmpfile && mv tmpfile ~/.bashrc
                 awk '!/alias integrity_hash_version/' ~/.bashrc  > tmpfile && mv tmpfile ~/.bashrc
                 awk '!/alias integrity_hash_path/' ~/.bashrc > tmpfile && mv tmpfile ~/.bashrc
                 awk '!/export INTEGRITY_HASH_DB_USER/' ~/.bashrc > tmpfile && mv tmpfile ~/.bashrc
                 awk '!/export INTEGRITY_HASH_DB_PASSWORD/' ~/.bashrc > tmpfile && mv tmpfile ~/.bashrc
                 awk '!/export TRUSTSTORE_FIS_GUI/' ~/.bashrc > tmpfile && mv tmpfile ~/.bashrc
-                awk '!/export ssl_file_integrity_scanner/' ~/.bashrc > tmpfile && mv tmpfile ~/.bashrc
-                awk '!/export integrity_hash_app_folder/' ~/.bashrc > tmpfile && mv tmpfile ~/.bashrc
+		awk '!/export ssl_file_integrity_scanner/' ~/.bashrc > tmpfile && mv tmpfile ~/.bashrc
+		awk '!/export integrity_hash_app_folder/' ~/.bashrc > tmpfile && mv tmpfile ~/.bashrc
                 echo -e "\033[1;32m Setting up your environment for Integrity Hash \033[0m"
-                echo -e "$start_integrity_hash" >> ~/.bashrc
+                echo -e "$start_gui" >> ~/.bashrc
+		echo -e "$start_cli" >> ~/.bashrc
                 echo -e "$integrity_hash_version_alias" >> ~/.bashrc
                 echo -e "$jump_to_folder_for_integrity_hash_release_alias" >> ~/.bashrc
                 echo -e "$integrity_hash_app_folder_env" >> ~/.bashrc
                 echo -e "$INTEGRITY_HASH_DB_USER_env" >> ~/.bashrc
                 echo -e "$INTEGRITY_HASH_DB_PASSWORD_env" >> ~/.bashrc
-                echo -e "$TRUSTSTORE_FIS_GUI_env" >> ~/.bashrc
-                echo -e "$ssl_file_integrity_scanner_env" >> ~/.bashrc
+		echo -e "$TRUSTSTORE_FIS_GUI_env" >> ~/.bashrc
+		echo -e "$ssl_file_integrity_scanner_env" >> ~/.bashrc
                 ;;
 
         *)
