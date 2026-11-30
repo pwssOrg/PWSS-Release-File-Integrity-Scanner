@@ -1,0 +1,63 @@
+
+#! /bin/bash
+<< Script_Information
+Updated: Nov-2026
+Purpose: Script used for Starting the Integrity Hash application
+
+This script will Start the Integrity Hash frontend app and the local File-Integrity Scannner backend.
+In addition - it will validate the SHA256 hashes of those two artifacts. Integrity Hash is a completly
+offline application. PWSS Values the privacy and integrity of your private files.
+
+Script Version:1.8
+Script_Information
+
+
+
+
+start_local_server_in_background(){
+file_path=${integrity_hash_app_folder}"/local_backend/File-Integrity-Scanner-1.9.2.jar"
+expected_hash="6447c5ac8f39535e66aceb820e08f774aefcfb524e682d541f26c47b97c53448"
+check_file_hash "$file_path" "$expected_hash"
+java -jar "$file_path" &
+
+pid=$!
+echo "Local backend Java app started with PID $pid"
+}
+
+start_frontend_app(){
+
+file_path=${integrity_hash_app_folder}"/linux/integrity_hash_cli_headless_linux/integrity-hash-cli"
+expected_hash="ae94f44975bf05ddd31d1f152b021091529058aa40c1b63a2b1246a57e27d3ec"
+check_file_hash "$file_path" "$expected_hash"
+
+bash -c ${integrity_hash_app_folder}"/linux/integrity_hash_cli_headless_linux/integrity-hash-cli"
+}
+
+check_file_hash() {
+    local file_path="$1"
+    local expected_hash="$2"
+
+    # Calculate the SHA-256 hash of the file
+    actual_hash=$(sha256sum "$file_path" | awk '{print $1}')
+
+    # Compare the calculated hash with the expected hash
+    if [ "$actual_hash" != "$expected_hash" ]; then
+        echo "Hash mismatch! The file has been tampered with or is incorrect."
+        echo "Expected: $expected_hash"
+        echo "Actual:   $actual_hash"
+        exit 1
+    else
+        echo "The file's SHA-256 hash matches the expected value. Proceeding..."
+    fi
+}
+
+# Check if something is running on port 15400
+if ss -tuln | grep ':15400'; then
+    echo "A process is running on port 15400."
+    start_frontend_app
+else
+    echo "No process is running on port 15400."
+    start_local_server_in_background
+    start_frontend_app
+fi
+
