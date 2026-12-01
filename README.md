@@ -34,7 +34,7 @@ It offers advanced features such as file integrity scanning, full scan history i
 
 
 
-## Integrity Hash is now an open-source package
+## Open Source
 
 The required SSL configuration values and open-source license information are included in the installation script to simplify deployment. We will be happy to assist you if you have any inquiries regarding Integrity Hash.
 
