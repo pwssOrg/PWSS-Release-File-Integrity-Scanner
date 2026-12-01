@@ -104,7 +104,7 @@ For inquiries regarding license keys, SSL passwords, custom packages, or general
 
 - **Support:** support@pwss.dev
 - **HR:** hr@pwss.dev
-- **Security and installation:** security@pwss.dev
+- **Security and installation:** [security@pwss.dev](https://github.com/orgs/pwssOrg/discussions/371)
 
 
 <div align="center">
