@@ -7,8 +7,8 @@ This repository contains the release artifacts and installation scripts for inst
 Feel free to use, modify, or extend this FIM solution, provided that you comply with the terms of the Apache License 2.0.
 
 <!-- Project Hero Image -->
-
-<img alt="bild" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/393-integrity-hash-v-1_8/.github/assets/images/guilherme-lahmann-c0xrT0QykL8-unsplash.jpg" />
+<a href="https://github.com/orgs/pwssOrg/projects/9?pane=info&statusUpdateId=152365">
+<img alt="bild" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/393-integrity-hash-v-1_8/.github/assets/images/guilherme-lahmann-c0xrT0QykL8-unsplash.jpg" /></a>
 
 
 
@@ -29,8 +29,8 @@ Feel free to use, modify, or extend this FIM solution, provided that you comply 
 PWSS offers you the Integrity Hash security solution designed to protect your online assets from various cyber threats.
 It offers advanced features such as file integrity scanning, full scan history in persistent storage, and advanced cryptographic integrity protection designed with consideration for emerging quantum computing threats.. 
 
-
-<img width="1920" height="1340" alt="walls-io-ZRmSqNfrtGw-unsplash" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/393-integrity-hash-v-1_8/.github/assets/images/walls-io-ZRmSqNfrtGw-unsplash.jpg" />
+<a href="https://github.com/orgs/pwssOrg/discussions/368">
+<img width="1920" height="1340" alt="walls-io-ZRmSqNfrtGw-unsplash" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/393-integrity-hash-v-1_8/.github/assets/images/walls-io-ZRmSqNfrtGw-unsplash.jpg" /> </a>
 
 
 
