@@ -2,7 +2,9 @@
 
 Welcome to the official release repository of **PWSS Integrity Hash**.
 
-This repository contains the release artifacts and installation scripts for installing Integrity Hash on Windows, Linux, and macOS. Feel free to use, modify, or extend this FIM solution, provided that you comply with the terms of the Apache License 2.0.
+This repository contains the release artifacts and installation scripts for installing Integrity Hash on Windows, Linux, and macOS. 
+
+Feel free to use, modify, or extend this FIM solution, provided that you comply with the terms of the Apache License 2.0.
 
 <!-- Project Hero Image -->
 
