@@ -8,7 +8,7 @@ Feel free to use, modify, or extend this FIM solution, provided that you comply 
 
 <!-- Project Hero Image -->
 <a href="https://github.com/orgs/pwssOrg/projects/9?pane=info&statusUpdateId=152365">
-<img alt="bild" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/393-integrity-hash-v-1_8/.github/assets/images/guilherme-lahmann-c0xrT0QykL8-unsplash.jpg" /></a>
+<img alt="bild" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/v1.8/.github/assets/images/guilherme-lahmann-c0xrT0QykL8-unsplash.jpg" /></a>
 
 
 
@@ -30,7 +30,7 @@ PWSS offers you the Integrity Hash security solution designed to protect your on
 It offers advanced features such as file integrity scanning, full scan history in persistent storage, and advanced cryptographic integrity protection designed with consideration for emerging quantum computing threats.. 
 
 <a href="https://github.com/orgs/pwssOrg/discussions/368">
-<img width="1920" height="1340" alt="walls-io-ZRmSqNfrtGw-unsplash" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/393-integrity-hash-v-1_8/.github/assets/images/walls-io-ZRmSqNfrtGw-unsplash.jpg" /> </a>
+<img width="1920" height="1340" alt="walls-io-ZRmSqNfrtGw-unsplash" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/v1.8/.github/assets/images/walls-io-ZRmSqNfrtGw-unsplash.jpg" /> </a>
 
 
 
@@ -94,7 +94,7 @@ For assistance with installation, please contact our team at security@pwss.dev.
 
 
  <a href="https://pwss.dev">
-<img alt="maria-cappelli" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/master/.github/assets/images/maria-cappelli-26YOSbRw65A-unsplash.jpg?raw=true" />
+<img alt="maria-cappelli" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/v1.8/.github/assets/images/maria-cappelli-26YOSbRw65A-unsplash.jpg?raw=true" />
  </a>
  
 
@@ -121,7 +121,7 @@ For inquiries regarding license keys, SSL passwords, custom packages, or general
 
   <a href="https://github.com/orgs/pwssOrg/discussions/categories/pwss-release-repository">
     <img
-      src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/master/.github/assets/images/ryan-byrne-9tnUpg4wFWA-unsplash.jpg?raw=true"
+      src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/v1.8/.github/assets/images/ryan-byrne-9tnUpg4wFWA-unsplash.jpg?raw=true"
       alt="Project forum"
       width="128"
       height="96"
