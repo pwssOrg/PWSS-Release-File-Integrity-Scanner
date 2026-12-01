@@ -1,65 +1,132 @@
 # PWSS Release Repository
-![samuel-regan-asante-uE4gXrpDzxw-unsplash](https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/master/.github/assets/images/samuel-regan-asante-uE4gXrpDzxw-unsplash.jpg?raw=true)
+
+Welcome to the official release repository of **PWSS Integrity Hash**.
+
+This repository contains the release artifacts and installation scripts for installing Integrity Hash on Windows, Linux, and macOS.
+
+Feel free to use, modify, or extend this FIM solution, provided that you comply with the terms of the Apache License 2.0.
+
+<!-- Project Hero Image -->
+
+<img alt="bild" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/393-integrity-hash-v-1_8/.github/assets/images/guilherme-lahmann-c0xrT0QykL8-unsplash.jpg" />
 
 
-Welcome to the official release repository of PWSS Integrity Hash. This repository contains the
-artifact and installation scripts for our web security solution. Feel free to use or extend this FIM Solution (as long as you follow the Apache License 2.0 guide-lines). 
+
+
+
 
 ## Table of Contents
 
 - [About PWSS](#about-pwss)
-- [Open Source](#Integrity-Hash-is-now-an-open-source-package)
+- [Open Source](#open-source)
+- [Quantum-Ready Security Considerations](#quantum-ready-security-considerations)
 - [How to Install](#how-to-install)
-- [Contact](#contact)
+- [Installation Guides](#installation-guides)
+- [Contact and Discussion Forum](#contact-and-discussion-forum)
 
 ## About PWSS
 
-PWSS offers a comprehensive web security solution designed to protect your online assets from various cyber threats.
-It offers advanced features such as file integrity scanning, full scan history in persistent storage, and enhanced resistance against quantum computing attacks. 
+PWSS offers you the Integrity Hash security solution designed to protect your online assets from various cyber threats.
+It offers advanced features such as file integrity scanning, full scan history in persistent storage, and advanced cryptographic integrity protection designed with consideration for emerging quantum computing threats.. 
 
- <a href="https://github.com/orgs/pwssOrg/discussions/categories/pwss-release-repository">
-<img alt="Project forum" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/master/.github/assets/images/ryan-byrne-9tnUpg4wFWA-unsplash.jpg?raw=true"/></a>
+
+<img width="1920" height="1340" alt="walls-io-ZRmSqNfrtGw-unsplash" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/393-integrity-hash-v-1_8/.github/assets/images/walls-io-ZRmSqNfrtGw-unsplash.jpg" />
+
 
 
 ## Integrity Hash is now an open-source package
 
-The correct SSL passwords and an open-source license key are now included in the installation script. We will be happy to assist you if you have any inquiries regarding PWSS. 🙂
+The required SSL configuration values and open-source license information are included in the installation script to simplify deployment. We will be happy to assist you if you have any inquiries regarding Integrity Hash.
+
+## Quantum-Ready Security Considerations
+
+Integrity Hash maintains historical file integrity records, providing a foundation for long-term integrity verification and forensic analysis.
+
+By preserving historical integrity values and supporting cryptographic evolution, the solution is designed to facilitate adaptation to emerging cryptographic threats, including advances in quantum computing.
+
+This approach helps you maintain historical integrity evidence while preparing their security infrastructure for future cryptographic requirements.
 
 
 ## How to Install
 
+### Linux
+
+Run the installation script:
+
+
 
 ```bash
-# Install on Linux
 ./linux_amd_install
-
-# Install on Windows 11
-Double click on install_integrity_hash_pwss
-
-# Install on Mac OS 
-Please contact our team at security@pwss.dev
-Installation not supported on macOS < 10.15 (Catalina)
 ```
 
-[Install Guide WIN 11](https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/master/.github/assets/docs/Instructions_for_installing_Integrity_Hash_on_Windows_11.pdf)
----
-[Install Guide Linux Linux_x64_amd](https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/tree/v1.8/linux_x64_amd_installer)
+### Windows 11
+
+Double-click:
 
 
+
+```text
+install_integrity_hash_pwss.exe
+```
+
+### macOS
+
+**Installation script:** [install\_integrity\_hash\_macos.sh](<https://github.com/pwssOrg/fis-mac-release/blob/main/pwss_installer/scripts/install_integrity_hash_macos.sh>)
+
+**DMG package:** [macOS Releases](<https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/tree/master/macos>)
+
+To run the installation script:
+
+```bash
+./install_integrity_hash_macos.sh
+```
+
+For assistance with installation, please contact our team at security@pwss.dev.
+
+**Note:** Installation is not supported on macOS versions earlier than 10.15 (Catalina).
+
+
+## Installation Guides
+
+- **Windows 11:** [Installation Guide](https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/master/.github/assets/docs/Instructions_for_installing_Integrity_Hash_on_Windows_11.pdf)
+- **Linux x64:** [Installation Guide (`Linux_x64_amd`)](https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/tree/v1.8/linux_x64_amd_installer)
 
 
 
  <a href="https://pwss.dev">
 <img alt="maria-cappelli" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/master/.github/assets/images/maria-cappelli-26YOSbRw65A-unsplash.jpg?raw=true" />
  </a>
+ 
+
+## Contact and Discussion Forum
+
+For inquiries regarding license keys, SSL passwords, custom packages, or general support, please contact our team:
+
+- **Support:** support@pwss.dev
+- **HR:** hr@pwss.dev
+- **Security and installation:** security@pwss.dev
 
 
-## Contact
+<div align="center">
 
-For any inquiries regarding license keys, SSL passwords, or custom packages, please contact our  team at:
+  <h3>Discussion Forum  💬</h3>
 
-**Email:** support@pwss.dev
+  <p>
+    You can also contact us through our discussion forum below —
+    whether you need support or simply want to leave a friendly note
+    if you like Integrity Hash. ❤️
+  </p>
 
-**HR:** hr@pwss.dev
+  <p>:arrow_down:</p>
 
----
+  <a href="https://github.com/orgs/pwssOrg/discussions/categories/pwss-release-repository">
+    <img
+      src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/master/.github/assets/images/ryan-byrne-9tnUpg4wFWA-unsplash.jpg?raw=true"
+      alt="Project forum"
+      width="128"
+      height="96"
+      style="border: 2px solid #58a6ff; border-radius: 12px; padding: 5px;"
+    />
+  </a>
+
+  
