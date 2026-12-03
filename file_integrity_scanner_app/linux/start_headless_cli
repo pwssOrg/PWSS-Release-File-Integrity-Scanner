@@ -1,14 +1,14 @@
 
 #! /bin/bash
 << Script_Information
-Updated: Nov-2026
+Updated: Dec-2026
 Purpose: Script used for Starting the Integrity Hash application
 
 This script will Start the Integrity Hash frontend app and the local File-Integrity Scannner backend.
 In addition - it will validate the SHA256 hashes of those two artifacts. Integrity Hash is a completly
 offline application. PWSS Values the privacy and integrity of your private files.
 
-Script Version:1.8
+Script Version:1.81
 Script_Information
 
 
@@ -16,7 +16,7 @@ Script_Information
 
 start_local_server_in_background(){
 file_path=${integrity_hash_app_folder}"/local_backend/File-Integrity-Scanner-1.9.2.jar"
-expected_hash="6447c5ac8f39535e66aceb820e08f774aefcfb524e682d541f26c47b97c53448"
+expected_hash="b4ed7392e9c61164c432f262611db260ec24b86ec23eafce67a12a466fe19c37"
 check_file_hash "$file_path" "$expected_hash"
 java -jar "$file_path" &
 
