@@ -1,8 +1,8 @@
 #! /bin/bash
 << Script_Information
-Updated: Nov-2026
+Updated: Dec-2026
 Purpose: Script used for installing Integrity Hash
-Script_Version:1.8
+Script_Version:1.8.1
 Script_Information
 
 : '
@@ -331,7 +331,7 @@ else
   echo "Error: File '$FILE_PATH_2' does not exist."
 fi
 
-FILE_PATH_3="../file_integrity_scanner_app/linux/start_headless_cli"
+FILE_PATH_3="../file_integrity_scanner_app/linux/integrity_hash_cli_headless_linux/start_headless_cli"
 
 # Check if start_headless_cli exists
 if [[ -f "$FILE_PATH_3" ]]; then
@@ -342,6 +342,19 @@ if [[ -f "$FILE_PATH_3" ]]; then
   fi
 else
   echo "Error: File '$FILE_PATH_3' does not exist."
+fi
+
+FILE_PATH_4="../file_integrity_scanner_app/linux/integrity_hash_cli_headless_linux/integrity-hash-cli"
+
+# Check if start_headless_cli exists
+if [[ -f "$FILE_PATH_4" ]]; then
+  # Check if start_headless_cli is executable
+  if [[ ! -x "$FILE_PATH_4" ]]; then
+
+   sudo chmod +x "$FILE_PATH_4"
+  fi
+else
+  echo "Error: File '$FILE_PATH_4' does not exist."
 fi
 
 
@@ -364,7 +377,7 @@ echo "------------------------------------------------------"
 echo "ALIASES INCLUDED:"
 echo "------------------------------------------------------"
 echo "integrity_hash          - Starts Integrity Hash GUI"
-echo "ie_cli                  - Starts Integrity Hash CLI"
+echo "ihashcli                - Starts Integrity Hash CLI"
 echo "integrity_hash_version  - Displays Integrity Hash version"
 echo "integrity_hash_path     - Navigates to the application folder"
 echo ""
