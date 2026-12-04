@@ -22,7 +22,7 @@ integrity_hash_linux_path=${integrity_hash_install_path}"/linux/"
 
 #Aliases
 start_gui="alias integrity_hash='cd $integrity_hash_linux_path && bash start_integrity_hash'"
-start_cli="alias ihashcli='bash -c $integrity_hash_linux_path/integrity_hash_cli_headless_linux/ && bash start_headless_cli'"
+start_cli="alias ihashcli='cd $integrity_hash_linux_path/integrity_hash_cli_headless_linux/ && bash start_headless_cli'"
 integrity_hash_version_alias="alias integrity_hash_version='echo $Version'"
 jump_to_folder_for_integrity_hash_release_alias="alias integrity_hash_path='cd $integrity_hash_install_path && ls -lt'"
 
