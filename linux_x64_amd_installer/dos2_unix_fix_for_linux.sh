@@ -21,9 +21,12 @@ FILES=(
     "psql_files/psql/pass/avocado"
     "setup_enviroment/integrity_hash_enviroment"
     "../file_integrity_scanner_app/linux/start_integrity_hash"
-    "../file_integrity_scanner_app/linux/start_headless_cli"
+    "../file_integrity_scanner_app/linux/integrity_hash_cli_headless_linux/start_headless_cli"
     "../file_integrity_scanner_app/linux/integrity_hash_cli_headless_linux/integrity-hash-cli"
     "../file_integrity_scanner_app/linux/integrity_hash_cli_headless_linux/.cli_certificate/localhost_0x864D8382_public.pem"
+    "../file_integrity_scanner_app/frontend/app_storage/picture/splashscreen/file_integrity_scanner_splash_screen_m.JPG"
+    "../file_integrity_scanner_app/frontend/options/app.config"
+
 )
 
 # --- CONVERT FILES ---
