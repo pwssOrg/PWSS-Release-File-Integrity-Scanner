@@ -1,4 +1,4 @@
-linux_amd_install : 428A5DC7570AD1FF4F6BD338F21327B65DC92A3991212C84379A9FDF731A29E7
-dos2_unix_fix_for_linux.sh : 3BAC48F115C523E3E810D384339682636442415296531374883200CF158E28CF
+linux_amd_install : c18ae1d020d2cb0ab953dcac9e888de0669e5dc310464ccaa95f4950b902afd0
+dos2_unix_fix_for_linux.sh : 8cf1b8dad4834ddeac0dc404ab7303c9e8480bb2e83cab7b9892e3e2aeb73548
 
 Please note that line endings may change this hash!
