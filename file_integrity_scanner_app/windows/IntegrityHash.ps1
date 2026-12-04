@@ -1,6 +1,6 @@
-# Version: 1.7
-# Date: May 24, 2026
-# Author:  © PWSS Org
+# Version: 1.8
+# Date: Dec 03, 2026
+# Author:  © 2026 PWSS Org
 
 
 if ($MyInvocation.MyCommand.Path) {
@@ -47,25 +47,25 @@ else {
 
 . "$scriptDirectory\..\..\verify_integrity\verify_integrity.ps1"
 
-$fileIntegrityScannerJar = "$scriptDirectory\..\local_backend\File-Integrity-Scanner-1.9.1.jar"
-$expectedSha256FileIntegrityScannerJar = "7B4E109D70C30732D3C3E174CE8002A1F539439A4E808510272EDE8006E7981B"
+$fileIntegrityScannerJar = "$scriptDirectory\..\local_backend\File-Integrity-Scanner-1.9.2.jar"
+$expectedSha256FileIntegrityScannerJar = "B4ED7392E9C61164C432F262611DB260EC24B86EC23EAFCE67A12A466FE19C37"
 
 if (Verify-SHA256 -FilePath $fileIntegrityScannerJar -ExpectedHash $expectedSha256FileIntegrityScannerJar) {
-    # Write-Host -ForegroundColor Green "The file (File-Integrity-Scanner-1.9.1.jar) hash matches the expected SHA256."
+    # Write-Host -ForegroundColor Green "The file (File-Integrity-Scanner-1.9.2.jar) hash matches the expected SHA256."
 } else {
-    Write-Host -ForegroundColor Red "The file (File-Integrity-Scanner-1.9.1.jar) hash does NOT match the expected SHA256."
+    Write-Host -ForegroundColor Red "The file (File-Integrity-Scanner-1.9.2.jar) hash does NOT match the expected SHA256."
     Contact-Message
     exit
 
 }
 
-$integrityHashJar = "$scriptDirectory\..\frontend\integrity_hash-1.2.4.jar"
-$expectedSha256IntegrityHashJar = "5D26977B0280D4B22F1B43AE3CF4FA774B8BE97496FB4CA6CC7ECC0E80E909E0"
+$integrityHashJar = "$scriptDirectory\..\frontend\integrity_hash-2.0.jar"
+$expectedSha256IntegrityHashJar = "C33FBAF4699E9B26B311FDB1B8FE13D2A4FD80C5B61BBF89945944F208502B1E"
 
 if (Verify-SHA256 -FilePath $integrityHashJar -ExpectedHash $expectedSha256IntegrityHashJar) {
-    # Write-Host -ForegroundColor Green "The file (integrity_hash-1.2.4.jar) hash matches the expected SHA256."
+    # Write-Host -ForegroundColor Green "The file (integrity_hash-2.0.jar) hash matches the expected SHA256."
 } else {
-    Write-Host -ForegroundColor Red "The file (integrity_hash-1.2.4.jar) hash does NOT match the expected SHA256."
+    Write-Host -ForegroundColor Red "The file (integrity_hash-2.0.jar) hash does NOT match the expected SHA256."
     Contact-Message
     exit
 
@@ -94,53 +94,53 @@ if ($null -eq $portInUse) {
     # Write-Host "Nothing is running on port 15400. Starting the process..."
 
     
-    Start-Process -FilePath "java" -ArgumentList "-jar", ".\..\local_backend\File-Integrity-Scanner-1.9.1.jar" -NoNewWindow
+    Start-Process -FilePath "java" -ArgumentList "-jar", ".\..\local_backend\File-Integrity-Scanner-1.9.2.jar" -NoNewWindow
     # Write-Host "File-Integrity-Scanner started."
     
     Start-Process -FilePath "java" `
-    -ArgumentList "-jar `".\integrity_hash-1.2.4.jar`"" `
+    -ArgumentList "-jar `".\integrity_hash-2.0.jar`"" `
     -NoNewWindow `
     -Wait
     Stop-Process -Id $pid
 } else {
    # Write-Host "File-Integrity-Scanner is already running on port 15400."
    Start-Process -FilePath "java" `
-    -ArgumentList "-jar `".\integrity_hash-1.2.4.jar`"" `
+    -ArgumentList "-jar `".\integrity_hash-2.0.jar`"" `
     -NoNewWindow `
     -Wait
    Stop-Process -Id $pid 
 }
 
+
 # SIG # Begin signature block
-# MIIFngYJKoZIhvcNAQcCoIIFjzCCBYsCAQExDzANBglghkgBZQMEAgEFADB5Bgor
-# BgEEAYI3AgEEoGswaTA0BgorBgEEAYI3AgEeMCYCAwEAAAQQH8w7YFlLCE63JNLG
-# KX7zUQIBAAIBAAIBAAIBAAIBADAxMA0GCWCGSAFlAwQCAQUABCDNQiTzJTLiE4B/
-# 6fziURa+RyNDf6+rh47y3SHI0MV+iqCCAxAwggMMMIIB9KADAgECAhBeZW/A4sNK
-# o0SAMEesMIGFMA0GCSqGSIb3DQEBCwUAMB4xHDAaBgNVBAMME1BXU1MgSW50ZWdy
-# aXR5IEhhc2gwHhcNMjYwNTEwMTMyMjIxWhcNMjcwNTEwMTM0MjIxWjAeMRwwGgYD
-# VQQDDBNQV1NTIEludGVncml0eSBIYXNoMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A
-# MIIBCgKCAQEA2pSzNsVgdNkPKvyOWADNRyLoSqoLXbFQkpy4iXLDW1eyzDvOFyFk
-# 9L9V2k6OokgNDWirW2tWloO4HT8FfWvQjgUrneU9X6ezwY/TqbfIL28hqxuyoGXT
-# fMYChA/HqV2O5MVgKd2Mk9INIFHZfvpiDITEkheaphmytr8KghcYu58mWrME59CF
-# iPeSzTHLNjZr6qJMOtr7WrNL2h0+E3s+5Owy37v5yYbYFhAbEbiGjVlCFVd0Hkpw
-# nnVPNPIb8HVIVbX8INVtG1cZXAX+QPOLdS83WM+6MhtMkG+VjAlnrsbGJLkaTK2Y
-# 2b0jQc+RVIdUDKeNOPxywFBs0QDKQ52h6QIDAQABo0YwRDAOBgNVHQ8BAf8EBAMC
-# B4AwEwYDVR0lBAwwCgYIKwYBBQUHAwMwHQYDVR0OBBYEFDQ00Do6hqex0I/1nila
-# aYOh3e+zMA0GCSqGSIb3DQEBCwUAA4IBAQDGFzFYPJnXD6/HSI/plDdAdUd7Bken
-# ewOoyE7nxHROumZ1ZcALEY9Pbit8kDizeXjUrbQeemuffd3FtBqvypHqgOVsw0S0
-# oOmB9XkaEqphFVO/q7SWXEqTpFyIVQnWUTxnoMI7EsxQ4I5L6R/LhJeY76kDfSl3
-# oK2B7sQMkDXEnde0Mo42B+YU2ccEqIXtitnnRDKS8WOanFT7ue8gxpcZ21HiUH24
-# 7xrpEF59u+FjfOPm6AvUmbz6ezeD4G3PxXr8rddsw6iOHNesW4qbdshvRQuz4fEU
-# zKGq9hjlQFqab/533KpTTefaa5eFkUkMWWoCt1iMet5yLZiHqeFqqbdEMYIB5DCC
-# AeACAQEwMjAeMRwwGgYDVQQDDBNQV1NTIEludGVncml0eSBIYXNoAhBeZW/A4sNK
-# o0SAMEesMIGFMA0GCWCGSAFlAwQCAQUAoIGEMBgGCisGAQQBgjcCAQwxCjAIoAKA
-# AKECgAAwGQYJKoZIhvcNAQkDMQwGCisGAQQBgjcCAQQwHAYKKwYBBAGCNwIBCzEO
-# MAwGCisGAQQBgjcCARUwLwYJKoZIhvcNAQkEMSIEIJf7COBh4euG9OjcojV94tGn
-# gicmQKGCdHOg7D33zjgZMA0GCSqGSIb3DQEBAQUABIIBALxA8YpN3/nIHmeBnJHD
-# CmbVz1ibnYYT02DGqbh6kCXrdND6KQtzVECNT1pB2zCwT8uY7anV8jKB3u67qM8J
-# ytueYZdK1ULxPUN+tPrqrKchfYQQCL0xM+yyZdhwjNgkjtIRXnsuzJq5IAsyM5Sf
-# dzGReL3dxRv0NxEQajQMKs4+dhZa6bgc4H9GCn6IB3gIDfDZNpdlf82OzEX99D4q
-# 4a6GAblmFfLCLX957SArd1EUh/vDLZ4eRrUx3J7hnlb4+2yRhiimbWvG3ueIdw0M
-# NmjOys9GY03FBGOBDgE0bZ6GjgGKtoBt0Sj8qVc2yhci2HbK/A6q45BqXQ02eY4Q
-# kRM=
+# MIIFeQYJKoZIhvcNAQcCoIIFajCCBWYCAQExCzAJBgUrDgMCGgUAMGkGCisGAQQB
+# gjcCAQSgWzBZMDQGCisGAQQBgjcCAR4wJgIDAQAABBAfzDtgWUsITrck0sYpfvNR
+# AgEAAgEAAgEAAgEAAgEAMCEwCQYFKw4DAhoFAAQUtOC1TfenzZi3nAjqosR96HJr
+# 0eagggMQMIIDDDCCAfSgAwIBAgIQXmVvwOLDSqNEgDBHrDCBhTANBgkqhkiG9w0B
+# AQsFADAeMRwwGgYDVQQDDBNQV1NTIEludGVncml0eSBIYXNoMB4XDTI2MDUxMDEz
+# MjIyMVoXDTI3MDUxMDEzNDIyMVowHjEcMBoGA1UEAwwTUFdTUyBJbnRlZ3JpdHkg
+# SGFzaDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBANqUszbFYHTZDyr8
+# jlgAzUci6EqqC12xUJKcuIlyw1tXssw7zhchZPS/VdpOjqJIDQ1oq1trVpaDuB0/
+# BX1r0I4FK53lPV+ns8GP06m3yC9vIasbsqBl03zGAoQPx6ldjuTFYCndjJPSDSBR
+# 2X76YgyExJIXmqYZsra/CoIXGLufJlqzBOfQhYj3ks0xyzY2a+qiTDra+1qzS9od
+# PhN7PuTsMt+7+cmG2BYQGxG4ho1ZQhVXdB5KcJ51TzTyG/B1SFW1/CDVbRtXGVwF
+# /kDzi3UvN1jPujIbTJBvlYwJZ67GxiS5GkytmNm9I0HPkVSHVAynjTj8csBQbNEA
+# ykOdoekCAwEAAaNGMEQwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUF
+# BwMDMB0GA1UdDgQWBBQ0NNA6OoansdCP9Z4pWmmDod3vszANBgkqhkiG9w0BAQsF
+# AAOCAQEAxhcxWDyZ1w+vx0iP6ZQ3QHVHewZHp3sDqMhO58R0TrpmdWXACxGPT24r
+# fJA4s3l41K20Hnprn33dxbQar8qR6oDlbMNEtKDpgfV5GhKqYRVTv6u0llxKk6Rc
+# iFUJ1lE8Z6DCOxLMUOCOS+kfy4SXmO+pA30pd6Ctge7EDJA1xJ3XtDKONgfmFNnH
+# BKiF7YrZ50QykvFjmpxU+7nvIMaXGdtR4lB9uO8a6RBefbvhY3zj5ugL1Jm8+ns3
+# g+Btz8V6/K3XbMOojhzXrFuKm3bIb0ULs+HxFMyhqvYY5UBamm/+d9yqU03n2muX
+# hZFJDFlqArdYjHreci2Yh6nhaqm3RDGCAdMwggHPAgEBMDIwHjEcMBoGA1UEAwwT
+# UFdTUyBJbnRlZ3JpdHkgSGFzaAIQXmVvwOLDSqNEgDBHrDCBhTAJBgUrDgMCGgUA
+# oHgwGAYKKwYBBAGCNwIBDDEKMAigAoAAoQKAADAZBgkqhkiG9w0BCQMxDAYKKwYB
+# BAGCNwIBBDAcBgorBgEEAYI3AgELMQ4wDAYKKwYBBAGCNwIBFTAjBgkqhkiG9w0B
+# CQQxFgQUljei/4OcRUaIfu6KfaqBscL1/aQwDQYJKoZIhvcNAQEBBQAEggEAxZwK
+# MB7K43jegUt+fZDeds2alcWnS2z4UL+cIiHCQAIRGGyD/p6BzyKtSIBlBVOyaLc8
+# N1omtk2XpC6Ji/OHyMz2Vn9T1xytPJY5gMkCL0tptX22q3tQRJg8AfVJNUky1t2/
+# q/kiO9vgitondXN04AiJKQkg4GhgiAHZmgaAnO71poEzYDBxJV68Mqssd4EREXMT
+# BZOgsf+ee3kHchFwBVH1zAEl+D0sU3/rYb/rjUuM7Khx7J2HuuC12zmdaI03pveK
+# 4cYXwFQM4NPLV7Sz3TZjpTyoC3o88dbuUhvm7ebK2Vx0d1TDPYTCsKF5gFA00JmF
+# oB9YALh5qOo6qt5xnA==
 # SIG # End signature block
