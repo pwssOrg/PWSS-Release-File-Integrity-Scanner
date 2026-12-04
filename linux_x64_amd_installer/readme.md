@@ -1,8 +1,6 @@
-# Install
+# Before Installing
 
-./linux_amd_install
-
-# Fixing Line Ending Issues (CRLF)
+## Fixing Line Ending Issues (CRLF)
 
 If you encounter errors such as:
 
@@ -45,4 +43,17 @@ You are now ready to proceed with the installation\!
 ```bash
 sudo apt update
 sudo apt install -y dos2unix
+```
+
+
+
+# Install
+
+
+```bash
+chmod +x ./linux_amd_install
+```
+
+```bash
+./linux_amd_install
 ```
