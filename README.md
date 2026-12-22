@@ -130,3 +130,12 @@ For inquiries regarding license keys, SSL passwords, custom packages, or general
   </a>
 
   
+## 📚 Documentation
+
+Looking for help with a particular feature?
+
+| Guide | Description |
+|---|---|
+| [Endpoint Reset](docs/guides/ENDPOINT_RESET.md) | Establish a fresh endpoint baseline. |
+| [Documentation](docs/) | Browse the complete documentation, guides, and resources. |
+ 
