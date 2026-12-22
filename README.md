@@ -88,7 +88,7 @@ For assistance with installation, please contact our team at security@pwss.dev.
 
 ## Installation Guides
 
-- **Windows 11:** [Installation Guide](https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/master/.github/assets/docs/Instructions_for_installing_Integrity_Hash_on_Windows_11.pdf)
+- **Windows 11:** [Installation Guide](https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/tree/v1.8/docs/install/INSTALL_WINDOWS_11.md)
 - **Linux x64:** [Installation Guide (`Linux_x64_amd`)](https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/tree/v1.8/linux_x64_amd_installer)
 
 
