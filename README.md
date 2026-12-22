@@ -16,7 +16,8 @@ Feel free to use, modify, or extend this FIM solution, provided that you comply 
 
 
 ## Table of Contents
-
+<details> <summary>Show Table of Contents</summary>
+ 
 - [About PWSS](#about-pwss)
 - [Open Source](#open-source)
 - [Quantum-Ready Security Considerations](#quantum-ready-security-considerations)
@@ -24,6 +25,8 @@ Feel free to use, modify, or extend this FIM solution, provided that you comply 
 - [Installation Guides](#installation-guides)
 - [Contact and Discussion Forum](#contact-and-discussion-forum)
 - [Documentation](#-documentation)
+
+</details>
 
 ## About PWSS
 
