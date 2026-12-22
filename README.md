@@ -23,6 +23,7 @@ Feel free to use, modify, or extend this FIM solution, provided that you comply 
 - [How to Install](#how-to-install)
 - [Installation Guides](#installation-guides)
 - [Contact and Discussion Forum](#contact-and-discussion-forum)
+- [Documentation](#-documentation)
 
 ## About PWSS
 
