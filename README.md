@@ -8,7 +8,7 @@ Feel free to use, modify, or extend this FIM solution, provided that you comply 
 
 <!-- Project Hero Image -->
 <a href="https://github.com/orgs/pwssOrg/projects/9?pane=info&statusUpdateId=152365">
-<img alt="bild" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/v1.8/.github/assets/images/guilherme-lahmann-c0xrT0QykL8-unsplash.jpg" /></a>
+<img alt="bild" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/v1.8.1/.github/assets/images/guilherme-lahmann-c0xrT0QykL8-unsplash.jpg" /></a>
 
 
 
@@ -16,13 +16,17 @@ Feel free to use, modify, or extend this FIM solution, provided that you comply 
 
 
 ## Table of Contents
-
+<details> <summary>Show Table of Contents</summary>
+ 
 - [About PWSS](#about-pwss)
 - [Open Source](#open-source)
 - [Quantum-Ready Security Considerations](#quantum-ready-security-considerations)
 - [How to Install](#how-to-install)
 - [Installation Guides](#installation-guides)
 - [Contact and Discussion Forum](#contact-and-discussion-forum)
+- [Documentation](#-documentation)
+
+</details>
 
 ## About PWSS
 
@@ -30,7 +34,7 @@ PWSS offers you the Integrity Hash security solution designed to protect your on
 It offers advanced features such as file integrity scanning, full scan history in persistent storage, and advanced cryptographic integrity protection designed with consideration for emerging quantum computing threats.. 
 
 <a href="https://github.com/orgs/pwssOrg/discussions/368">
-<img width="1920" height="1340" alt="walls-io-ZRmSqNfrtGw-unsplash" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/v1.8/.github/assets/images/walls-io-ZRmSqNfrtGw-unsplash.jpg" /> </a>
+<img width="1920" height="1340" alt="walls-io-ZRmSqNfrtGw-unsplash" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/v1.8.1/.github/assets/images/walls-io-ZRmSqNfrtGw-unsplash.jpg" /> </a>
 
 
 
@@ -88,13 +92,13 @@ For assistance with installation, please contact our team at security@pwss.dev.
 
 ## Installation Guides
 
-- **Windows 11:** [Installation Guide](https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/master/.github/assets/docs/Instructions_for_installing_Integrity_Hash_on_Windows_11.pdf)
-- **Linux x64:** [Installation Guide (`Linux_x64_amd`)](https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/tree/v1.8/linux_x64_amd_installer)
+- **Windows 11:** [Installation Guide](https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/tree/v1.8.1/docs/install/INSTALL_WINDOWS_11.md)
+- **Linux x64:** [Installation Guide (`Linux_x64_amd`)](https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/tree/v1.8.1/linux_x64_amd_installer)
 
 
 
  <a href="https://pwss.dev">
-<img alt="maria-cappelli" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/v1.8/.github/assets/images/maria-cappelli-26YOSbRw65A-unsplash.jpg?raw=true" />
+<img alt="maria-cappelli" src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/v1.8.1/.github/assets/images/maria-cappelli-26YOSbRw65A-unsplash.jpg?raw=true" />
  </a>
  
 
@@ -121,7 +125,7 @@ For inquiries regarding license keys, SSL passwords, custom packages, or general
 
   <a href="https://github.com/orgs/pwssOrg/discussions/categories/pwss-release-repository">
     <img
-      src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/v1.8/.github/assets/images/ryan-byrne-9tnUpg4wFWA-unsplash.jpg?raw=true"
+      src="https://github.com/pwssOrg/PWSS-Release-File-Integrity-Scanner/blob/v1.8.1/.github/assets/images/ryan-byrne-9tnUpg4wFWA-unsplash.jpg?raw=true"
       alt="Project forum"
       width="128"
       height="96"
@@ -130,3 +134,12 @@ For inquiries regarding license keys, SSL passwords, custom packages, or general
   </a>
 
   
+## 📚 Documentation
+
+Looking for help with a particular feature?
+
+| Guide | Description |
+|---|---|
+| [Endpoint Reset](docs/guides/ENDPOINT_RESET.md) | Establish a fresh endpoint baseline. |
+| [Documentation](docs/) | Browse the complete documentation, guides, and resources. |
+ 

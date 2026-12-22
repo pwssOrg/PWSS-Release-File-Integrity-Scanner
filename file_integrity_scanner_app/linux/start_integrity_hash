@@ -7,11 +7,11 @@ This script will Start the Integrity Hash frontend app and the local File-Integr
 In addition - it will validate the SHA256 hashes of those two artifacts. Integrity Hash is a completly
 offline application. PWSS Values the privacy and integrity of your private files.
 
-Script Version:1.8
+Script Version:1.8.1
 Script_Information
 start_local_server_in_background(){
-file_path=${integrity_hash_app_folder}"/local_backend/File-Integrity-Scanner-1.9.2.jar"
-expected_hash="b4ed7392e9c61164c432f262611db260ec24b86ec23eafce67a12a466fe19c37"
+file_path=${integrity_hash_app_folder}"/local_backend/File-Integrity-Scanner-1.9.4.jar"
+expected_hash="770c1aca28c57c36260184cc608ed9ead57a9072cef8ea73b72f1dd4fd026a0d"
 check_file_hash "$file_path" "$expected_hash"
 java -jar "$file_path" &
 
@@ -21,8 +21,8 @@ echo "Local backend Java app started with PID $pid"
 
 start_frontend_app(){
 
-file_path=${integrity_hash_app_folder}"/frontend/integrity_hash-2.0.jar"
-expected_hash="c33fbaf4699e9b26b311fdb1b8fe13d2a4fd80c5b61bbf89945944f208502b1e"
+file_path=${integrity_hash_app_folder}"/frontend/integrity_hash-2.1.jar"
+expected_hash="794ab8a8f0fe382ec5983a90238581469a53daa86296c89032170ce0e82f810f"
 check_file_hash "$file_path" "$expected_hash"
 # Set working directory to the frontend app
 cd ${integrity_hash_app_folder}"/frontend"
