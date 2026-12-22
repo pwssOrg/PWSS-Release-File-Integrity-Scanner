@@ -1,4 +1,4 @@
-# ☀️ Endpoint Reset
+# Endpoint Reset
 ### A fresh start. A clean baseline. A little peace of mind.
 
 Sometimes, it's good to start fresh.
